@@ -99,6 +99,42 @@ quote: "Prepare and deliver a team session on effective Claude/agent configurati
 created: 2026-11-17
 ```
 
+### TODO-SFU-0012 · Clock-generator logs and log fields to check
+```yaml
+id: TODO-SFU-0012
+status: open
+owner: Viswanadh, Marco
+due:
+priority:
+source: RAW-20261117-04
+quote: "identify the log fields needed to verify the system and RFx clock-generator frequencies and settings"
+created: 2026-11-17
+```
+
+### TODO-SFU-0013 · Integrate pending RFx RTL blocks (band gain, Doppler)
+```yaml
+id: TODO-SFU-0013
+status: open
+owner: Viswanadh, Marco, Marcelo
+due:
+priority:
+source: RAW-20261117-04
+quote: "Continue integrating the pending RFx RTL blocks, including band gain and Doppler"
+created: 2026-11-17
+```
+
+### TODO-SFU-0014 · Clean up CW-injection branch and release for top level
+```yaml
+id: TODO-SFU-0014
+status: open
+owner: Marco
+due:
+priority:
+source: RAW-20261117-04
+quote: "Review and clean up the CW-injection RTL branch, resolve the duplicate specifications, and release the branch for top-level integration"
+created: 2026-11-17
+```
+
 ### TODO-SFU-0009 · Schedule follow-up meeting on OBG-to-mapper interface
 ```yaml
 id: TODO-SFU-0009

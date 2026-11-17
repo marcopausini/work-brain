@@ -62,3 +62,39 @@ source: RAW-20261117-01
 quote: "Compile a prioritized list of software prerequisites by sprint"
 created: 2026-11-17
 ```
+
+### TODO-SFU-0006 · Decide clock scope of CW injection verification
+```yaml
+id: TODO-SFU-0006
+status: open
+owner: Roberto, Dana, Marco
+due:
+priority:
+source: RAW-20261117-02
+quote: "Resolve whether verification needs to model both ASIC and FPGA clock frequencies or only validate phase-increment behavior"
+created: 2026-11-17
+```
+
+### TODO-SFU-0007 · Machine-readable specification schema
+```yaml
+id: TODO-SFU-0007
+status: open
+owner: Marco, Marcelo
+due:
+priority:
+source: RAW-20261117-02
+quote: "Develop a structured machine-readable specification schema, such as YAML"
+created: 2026-11-17
+```
+
+### TODO-SFU-0008 · Team session on Claude/agent usage
+```yaml
+id: TODO-SFU-0008
+status: open
+owner: Marco
+due:
+priority:
+source: RAW-20261117-02
+quote: "Prepare and deliver a team session on effective Claude/agent configuration and usage"
+created: 2026-11-17
+```

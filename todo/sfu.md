@@ -98,3 +98,39 @@ source: RAW-20261117-02
 quote: "Prepare and deliver a team session on effective Claude/agent configuration and usage"
 created: 2026-11-17
 ```
+
+### TODO-SFU-0009 · Schedule follow-up meeting on OBG-to-mapper interface
+```yaml
+id: TODO-SFU-0009
+status: open
+owner: Raúl, Marco, Shlomi
+due:
+priority:
+source: RAW-20261117-03
+quote: "Schedule a follow-up meeting to resolve whether the OBG-to-mapper interface should retain the existing 72-bit payload plus sideband ports"
+created: 2026-11-17
+```
+
+### TODO-SFU-0010 · Document OBG and mapper ownership boundary
+```yaml
+id: TODO-SFU-0010
+status: open
+owner: Raúl, Marco, Shlomi
+due:
+priority:
+source: RAW-20261117-03
+quote: "Document the selected ownership boundary between the OBG link and mapper"
+created: 2026-11-17
+```
+
+### TODO-SFU-0011 · Assess 72-bit to 64-bit data-path change
+```yaml
+id: TODO-SFU-0011
+status: open
+owner: Raúl, Marco
+due:
+priority:
+source: RAW-20261117-03
+quote: "Assess the architectural implications of changing the established 72-bit data path to 64 bits"
+created: 2026-11-17
+```

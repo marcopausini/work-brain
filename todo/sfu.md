@@ -170,3 +170,27 @@ source: RAW-20261117-03
 quote: "Assess the architectural implications of changing the established 72-bit data path to 64 bits"
 created: 2026-11-17
 ```
+
+### TODO-SFU-0015 · Define device bring-up flow with inputs and outputs for Yocto team
+```yaml
+id: TODO-SFU-0015
+status: open
+owner: Marco
+due:
+priority:
+source: RAW-20261117-05
+quote: "Define and summarize the device bring-up flow, including the required inputs from and expected outputs for the system-level software team developing the Yocto environment"
+created: 2026-11-17
+```
+
+### TODO-SFU-0016 · Service-flow diagram from Nilay, expanded with BPMS services (dependency)
+```yaml
+id: TODO-SFU-0016
+status: open
+owner: Nilay
+due:
+priority:
+source: RAW-20261117-05
+quote: "Send Marco the service-flow diagram and expand it after consulting the current BPMS team"
+created: 2026-11-17
+```

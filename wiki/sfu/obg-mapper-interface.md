@@ -37,6 +37,12 @@ Marco: OBG-owned and mapper-owned fields are interleaved in the current frame. [
 Raúl: redesign needed only if CMT status moves into the payload stream. [RAW-20261117-03: "a redesign is only necessary if CMT status is moved into the main payload stream"]
 No final selection was documented. [RAW-20261117-03: "the meeting ended without documenting a final selection"]
 
+## OBG bitstream and ICD update (status 2026-11-03)
+Raúl has an OBG bitstream, lab validation not complete. [RAW-20261117-06: "Raúl generated an OBG bitstream but has not yet completed laboratory validation"]
+Updated OBG Frame and Link ICD changes where some frame fields are processed. [RAW-20261117-06: "analyzing the updated OBG Frame and OBG Link ICD, which changes where certain OBG Frame fields are processed"]
+OBG clock sources were updated. [RAW-20261117-06: "Vikas updated the clock sources needed for the OBG side"]
+**Action (Raúl):** Review bitstream and ICD changes, validate the clock sources. [RAW-20261117-06: "Review the generated OBG bitstream and ICD changes, complete the OBG-side work, and validate the updated clock sources once the bitstream is ready"]
+
 ## Mapper processing structure
 Adi: mapper holds separate sample and control logic. [RAW-20261117-03: "one path processes IQ or channel samples, while other logic handles mapping tables, addresses, control fields, and FIFO management"]
 Marco: mapper buffers channels and reads them by channel-map address. [RAW-20261117-03: "the channel mapper must buffer the received channels and read them using addresses supplied by the channel map"]

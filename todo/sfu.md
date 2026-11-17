@@ -194,3 +194,51 @@ source: RAW-20261117-05
 quote: "Send Marco the service-flow diagram and expand it after consulting the current BPMS team"
 created: 2026-11-17
 ```
+
+### TODO-SFU-0017 · Finalize and re-test CW inject RTL against updated spec
+```yaml
+id: TODO-SFU-0017
+status: open
+owner: Marco
+due:
+priority:
+source: RAW-20261117-06
+quote: "Finalize and re-test the CW inject RTL against the updated specification and confirm that its interface remains compatible"
+created: 2026-11-17
+```
+
+### TODO-SFU-0018 · Define top-down software flows and phase sequencing
+```yaml
+id: TODO-SFU-0018
+status: open
+owner: Nilay, Marco
+due:
+priority:
+source: RAW-20261117-06
+quote: "Meet to define the top-down software flows and phase sequencing for the initial and subsequent development phases"
+created: 2026-11-17
+```
+
+### TODO-SFU-0019 · Finalize filter-bank interface and simulation files
+```yaml
+id: TODO-SFU-0019
+status: open
+owner: Marco
+due:
+priority:
+source: RAW-20261117-06
+quote: "Finalize the filter-bank interface details and identify the required files and environment configuration for simulation"
+created: 2026-11-17
+```
+
+### TODO-SFU-0020 · Align CW inject verification with latest design
+```yaml
+id: TODO-SFU-0020
+status: open
+owner: Marcelo, Roberto, Marco
+due:
+priority:
+source: RAW-20261117-06
+quote: "Align the CW inject verification work with the latest design updates and begin verification of the updated implementation"
+created: 2026-11-17
+```

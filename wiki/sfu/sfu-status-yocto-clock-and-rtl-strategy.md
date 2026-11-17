@@ -24,6 +24,14 @@ Lua support is complete through milestone step five. [RAW-20261117-04: "S report
 YAML files exist for the OBG links. [RAW-20261117-04: "created YAML files for the OBG links needed to test the infrastructure"]
 C support and a compact SDK follow if the Lua flow works. [RAW-20261117-04: "If the register-access flow works, S will extend the work to C support and produce a compact software development kit"]
 Scripts are published in the repository for Yocto reuse. [RAW-20261117-04: "publish the scripts in the repository so Yuri can reuse the same scripts when building Yocto"]
+Earlier status (2026-11-03): Lua libraries are in the sprint goal so Raúl can script Aurora and 5-PRBS flows. [RAW-20261117-06: "enabling Raúl to create Lua scripts for the Aurora initialization and five-PR-BPMS flows"]
+Lua driver compatibility is unchecked; infrastructure uses older mapping-driver files. [RAW-20261117-06: "driver compatibility remains to be checked because the current Lua infrastructure uses older CPBF block-to-SO and mapping-driver files"]
+New Linux image planned with the features completed so far. [RAW-20261117-06: "release a new Linux image containing the features completed so far"]
+Image is reused if the new XSA has the same register file. [RAW-20261117-06: "reuse the image if the new XSA has the same register file, otherwise they will build a new image"]
+Generic register-memory-map work gets its own story for C and Lua. [RAW-20261117-06: "generic work should be represented by a separate story applicable to both environments"]
+**Action (S):** Deliver a tested Linux image. [RAW-20261117-06: "Deliver a tested Linux image for RFTC and FPGA work, including a bitstream-swapping test and a rebuilt image if compatibility issues arise"]
+**Action (S):** Add Lua libraries and verify driver compatibility. [RAW-20261117-06: "Add the Lua libraries and verify driver compatibility so Raul can run Lua scripts for the Aurora initialization and BPMS flows"]
+**Action (S):** Create the generic register-memory-map story. [RAW-20261117-06: "Create or move a generic story for the register memory-map file so it applies to both C and Lua rather than remaining under Lua-only support"]
 
 ## RTL integration and test strategy
 **Decision (meeting, 2026-11-12):** Continue RTL integration; defer broader testing until Yocto is stable and the environment is upgraded. [RAW-20261117-04: "continue RTL integration and defer broader testing until Yocto is stable and the environment is upgraded"]

@@ -33,3 +33,9 @@ Definition rests on the required clocks and the hardware initialisation sequence
 Yocto team gets a concise list of inputs and expected outputs. [RAW-20261117-05: "a concise description of the inputs required from the system-level software team and the outputs they should expect from device bring-up"]
 Marco starts after the static specifications and RTL work. [RAW-20261117-05: "they would first finish the current static specifications and RTL work, then return to the software focus and begin the device bring-up work"]
 **Action (Marco):** Define the bring-up flow with inputs and outputs for the Yocto team. [RAW-20261117-05: "Define and summarize the device bring-up flow, including the required inputs from and expected outputs for the system-level software team developing the Yocto environment"]
+
+## Top-down and bottom-up planning (status 2026-11-03)
+Nilay and Marco meet to define the top-down architecture and phased flows. [RAW-20261117-06: "Nilay will meet with Marco the following day to define the top-down software architecture"]
+Marco has started mapping the primary use case top-down. [RAW-20261117-06: "Marco had already begun mapping the primary use case from the top down"]
+Raúl builds the Aurora initialisation flow bottom-up. [RAW-20261117-06: "Raúl is implementing the Aurora initialization flow from the bottom up"]
+**Action (Nilay, Marco):** Define top-down flows and phase sequencing. [RAW-20261117-06: "Meet to define the top-down software flows and phase sequencing for the initial and subsequent development phases"]

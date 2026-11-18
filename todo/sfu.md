@@ -331,7 +331,7 @@ created: 2026-11-18
 ```yaml
 id: TODO-SFU-0028
 status: open
-owner:
+owner: Marco
 due: tomorrow afternoon
 priority:
 source: RAW-20261118-03

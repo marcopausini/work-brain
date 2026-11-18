@@ -302,3 +302,27 @@ source: RAW-20261118-01
 quote: "Compile the parallel PS/PL delivery roadmap and high-level milestones for Q4 2026 through Q2 2027"
 created: 2026-11-18
 ```
+
+### TODO-SFU-0026 · Review rm/cw-inject-telemetry branch before merge
+```yaml
+id: TODO-SFU-0026
+status: open
+owner: Marco
+due:
+priority:
+source: RAW-20261118-02
+quote: "it would be great if you could review them first since they affect some shared files"
+created: 2026-11-18
+```
+
+### TODO-SFU-0027 · Add pytest and scipy to Python 3.14.2 (dependency)
+```yaml
+id: TODO-SFU-0027
+status: open
+owner: Martin Falco
+due:
+priority:
+source: RAW-20261118-02
+quote: "I asked Martin Falco to add some python libraries that are missing"
+created: 2026-11-18
+```

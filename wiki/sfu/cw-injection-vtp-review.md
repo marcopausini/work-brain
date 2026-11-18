@@ -1,7 +1,7 @@
 ---
 title: CW injection block — VTP review and spec strategy
 project: sfu
-updated: 2026-11-17
+updated: 2026-11-18
 ---
 
 ## CW injection block
@@ -46,3 +46,16 @@ Knowledge is loaded per task, not the whole FPGA database. [RAW-20261117-02: "Re
 RTL plugin is used by the RTL group; architecture plugin mainly by Marco. [RAW-20261117-02: "the RTL plugin is used by the wider RTL engineering group, whereas the architecture plugin is primarily used by Marco"]
 Recent changes reduced daily usage cost. [RAW-20261117-02: "recent changes had already reduced daily usage costs"]
 **Action (Marco):** Deliver a team session on Claude/agent usage once the workflow is mature. [RAW-20261117-02: "Prepare and deliver a team session on effective Claude/agent configuration and usage"]
+
+## cw-inject-telemetry branch (chat, 2026-11-18)
+Roberto pushed rm/cw-inject-telemetry in the design repo. [RAW-20261118-02: "I pushed the rm/cw-inject-telemetry branch in the design repo"]
+Purpose: fix connectivity issues and reach ADR-0031 compliance. [RAW-20261118-02: "to address some connectivity issues and achieve ADR-0031 compliance"]
+RTL is stable. [RAW-20261118-02: "The RTL is stable"]
+Implemented tests pass; not all tests are implemented. [RAW-20261118-02: "Not all tests have been implemented yet."]
+Roberto says the changes should be ready to merge. [RAW-20261118-02: "the changes should be ready to merge"]
+Changes touch shared files. [RAW-20261118-02: "they affect some shared files"]
+**Action (Marco):** Review the branch before merge. [RAW-20261118-02: "it would be great if you could review them first since they affect some shared files"]
+PR description is in Roberto's verification tmp area, file pr_cw_inject_refmodel.md. [RAW-20261118-02: "PR description: /workarea/apaweuc1svm02/roberto.millon-tello/bpms/bpms-sfu-fpga-verif/tmp/pr_cw_inject_refmodel.md"]
+Modality supports Python 3.14.2. [RAW-20261118-02: "modality supports /tools/gnu/rocky/python/3.14.2/bin/python3"]
+It needs pytest and scipy. [RAW-20261118-02: "so it needs pytest and scipy"]
+**Action (Martin Falco):** Add the missing Python libraries. [RAW-20261118-02: "I asked Martin Falco to add some python libraries that are missing"]

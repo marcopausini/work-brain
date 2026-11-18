@@ -1,0 +1,6 @@
+Hi Marco, I pushed the rm/cw-inject-telemetry branch in the design repo to address some connectivity issues and achieve ADR-0031 compliance.
+The RTL is stable, and the tests implemented so far are passing. Not all tests have been implemented yet.
+I’m also sharing the PR description below. According to Claude, the changes should be ready to merge, but it would be great if you could review them first since they affect some shared files.
+PR description: /workarea/apaweuc1svm02/roberto.millon-tello/bpms/bpms-sfu-fpga-verif/tmp/pr_cw_inject_refmodel.md
+ 
+Also, I asked Martin Falco to add some python libraries that are missing, modality supports /tools/gnu/rocky/python/3.14.2/bin/python3 so it needs pytest and scipy

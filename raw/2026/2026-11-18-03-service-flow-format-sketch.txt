@@ -1,0 +1,23 @@
+Guys, do we have what we need to rollout the flow discussed this morning?
+ 
+I think so. Shall we have a pre-meeting on Monday morning and I can present the proposal?
+ 
+Sure, I'd like to ensure that before you come up with a full blown spec that we have the same concept in mind. Any chance you could sketch some points first?
+ 
+Is the format I presented the other week right? With the pre conditions (this would for instance set the issue of this morning - wait for the PL loaded before configuring the clock with the i2c 
+Flow diagram 
+Post conditions 
+Error handling 
+ 
+Right, but I meant sketch the content of the flow. Just to ensure it is not over detailed.
+Could you have Claude to detail it with puml format? this could be later handy as used with CPBF team
+ 
+Yes I am using for all diagram plantUML
+ 
+Is it tomorrow afternoon OK for the sketch?
+ 
+Sure
+ 
+Marco Pausini
+Is the format I presented the other week right? With the pre conditions (this would for instance set the issue of this morning - wait for the PL loaded before configuring the clock with the i2c Flow…
+This structure is OK & agreed. It should be applied for all service flows

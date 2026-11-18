@@ -326,3 +326,15 @@ source: RAW-20261118-02
 quote: "I asked Martin Falco to add some python libraries that are missing"
 created: 2026-11-18
 ```
+
+### TODO-SFU-0028 · Sketch the content of the init/service flow before the Monday pre-meeting
+```yaml
+id: TODO-SFU-0028
+status: open
+owner:
+due: tomorrow afternoon
+priority:
+source: RAW-20261118-03
+quote: "Is it tomorrow afternoon OK for the sketch?"
+created: 2026-11-18
+```

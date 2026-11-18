@@ -92,3 +92,15 @@ External optical portion is identified explicitly; internal blocks have a define
 **Action (Adi, Ashok, Nilay):** Present the init and service flow at the next review. [RAW-20261118-01: "Present the proposed operational initialization and service flow at the next review meeting"]
 **Action (Dotan):** Send the invitation for the follow-up meeting. [RAW-20261118-01: "Dotan will send an invitation to all participants"]
 Adi asked for Tuesday. [RAW-20261118-01: "Adi requesting Tuesday to allow the teams several days to prepare the flow"]
+
+## Service-flow format and pre-meeting (chat, 2026-11-18)
+**Decision (chat, 2026-11-18):** The presented flow structure is agreed and applies to all service flows. [RAW-20261118-03: "This structure is OK & agreed. It should be applied for all service flows"]
+Structure item: flow diagram. [RAW-20261118-03: "Flow diagram"]
+Structure item: post conditions. [RAW-20261118-03: "Post conditions"]
+Structure item: error handling. [RAW-20261118-03: "Error handling"]
+A pre-meeting on Monday morning was proposed to present the proposal. [RAW-20261118-03: "Shall we have a pre-meeting on Monday morning and I can present the proposal?"]
+Goal: same concept in mind before a full spec. [RAW-20261118-03: "I'd like to ensure that before you come up with a full blown spec that we have the same concept in mind"]
+A sketch of the flow content comes first, kept not over-detailed. [RAW-20261118-03: "I meant sketch the content of the flow. Just to ensure it is not over detailed."]
+Diagrams are requested in PlantUML so the CPBF team can reuse them. [RAW-20261118-03: "Could you have Claude to detail it with puml format? this could be later handy as used with CPBF team"]
+All diagrams are made in PlantUML. [RAW-20261118-03: "Yes I am using for all diagram plantUML"]
+Sketch is due tomorrow afternoon, accepted. [RAW-20261118-03: "Is it tomorrow afternoon OK for the sketch?"]

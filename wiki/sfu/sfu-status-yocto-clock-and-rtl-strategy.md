@@ -1,7 +1,7 @@
 ---
 title: SFU status — Yocto clock, register access, RTL strategy
 project: sfu
-updated: 2026-11-17
+updated: 2026-11-18
 ---
 
 ## Yocto clock quality
@@ -55,3 +55,13 @@ Broader RFX test follows the pending blocks and the 2026.1 upgrade. [RAW-2026111
 Framer and deframer are not tested. [RAW-20261117-04: "without testing the framer and deframer"]
 Monday DCU presentation covers general timing, not technical detail. [RAW-20261117-04: "the meeting is intended to address general timing rather than detailed technical content"]
 Viswanadh may join the presentation. [RAW-20261117-04: "Viswanadh could be added to the presentation"]
+
+## RFX DPC library support (meeting, 2026-11-18)
+RFX DPC is an AMD FPGA IP block with software drivers. [RAW-20261118-01: "RFX DPC is an AMD-provided FPGA IP block with software drivers"]
+Nilay counts it a required Linux/environment task. [RAW-20261118-01: "Nilay identified RFX DPC library support as a required Linux/environment task"]
+Software uses the ADC/DAC libraries to configure the block. [RAW-20261118-01: "the related ADC/DAC libraries are used by software to configure the block"]
+Existing SFU/BPMS code holds an earlier library version. [RAW-20261118-01: "The existing SFU/BPMS implementation contains an earlier library version."]
+Petalinux 2025.2 already uses an upgraded version. [RAW-20261118-01: "Petalinux 2025.2 already uses an upgraded version"]
+Yocto 2026.1 needs the 2026.2 library. [RAW-20261118-01: "the Yocto 2026.1 environment requires an upgrade to the 2026.2 library"]
+Latest AMD drivers may be needed after the Vivado upgrade. [RAW-20261118-01: "the team may need to obtain the latest AMD drivers after the Vivado upgrade"]
+**Action (Ashok, Nilay):** Upgrade and integrate the RFX DPC libraries. [RAW-20261118-01: "Upgrade and integrate the AMD RFX DPC libraries required for the Yocto 2026.1 environment, using the appropriate 2026.2 library version"]

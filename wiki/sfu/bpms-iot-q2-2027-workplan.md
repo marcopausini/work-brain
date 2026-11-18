@@ -1,7 +1,7 @@
 ---
 title: BPMS 1.0 workplan alignment — Q2 2027 IoT target
 project: sfu
-updated: 2026-11-17
+updated: 2026-11-18
 ---
 
 ## Q2 2027 IoT target
@@ -75,3 +75,14 @@ Verification process to be defined jointly. [RAW-20261117-01: "Shlomi agreed and
 ## ASIC validation priority
 **Decision (meeting, 2026-11-16):** FPGA data-path integration comes first. [RAW-20261117-01: "the immediate priority is FPGA data-path integration for the IoT demonstration"]
 ASIC activity may be postponed. [RAW-20261117-01: "the activity can be postponed"]
+
+## SFU milestones planning (meeting, 2026-11-18)
+Earlier plan: first DCU-to-SFU LTE-mode tests early Q1 2027. [RAW-20261118-01: "the earlier plan targeted initial DCU-to-SFU LTE-mode tests in early Q1 2027"]
+DCU team: common modules and OBG components only toward end of Q1. [RAW-20261118-01: "common modules and OBG-related components would be available only toward the end of Q1"]
+DCU-to-SFU connection may slip to end of Q2. [RAW-20261118-01: "with DCU-to-SFU connection potentially delayed until the end of Q2"]
+Dotan asked whether earlier OBG work can speed up the roadmap. [RAW-20261118-01: "Dotan asked whether the roadmap could be accelerated, particularly through earlier OBG work"]
+OBG physical work has started with low-level scripts. [RAW-20261118-01: "OBG physical work has already begun using low-level scripts"]
+Components are tested and integrated progressively, not after all software. [RAW-20261118-01: "implement and test individual components, and progressively integrate them rather than waiting for all software to be complete"]
+Dotan compiles deliverables for Q4 2026, Q1 2027 and possibly Q2 2027. [RAW-20261118-01: "Dotan is compiling deliverables for Q4 2026, Q1 2027, and potentially Q2 2027"]
+Roadmap carries parallel PS and PL tasks and milestone groups. [RAW-20261118-01: "parallel tasks and milestone groupings for PS and PL deliverables"]
+**Action (Dotan):** Compile the parallel PS/PL roadmap. [RAW-20261118-01: "Compile the parallel PS/PL delivery roadmap and high-level milestones for Q4 2026 through Q2 2027"]

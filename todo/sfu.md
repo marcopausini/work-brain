@@ -242,3 +242,63 @@ source: RAW-20261117-06
 quote: "Align the CW inject verification work with the latest design updates and begin verification of the updated implementation"
 created: 2026-11-17
 ```
+
+### TODO-SFU-0021 · BPMS 0.5 contact/service execution document (dependency)
+```yaml
+id: TODO-SFU-0021
+status: open
+owner: Ashok
+due:
+priority:
+source: RAW-20261118-01
+quote: "Ashok will share the BPMS 0.5 document describing the current contact and service execution steps"
+created: 2026-11-18
+```
+
+### TODO-SFU-0022 · Clock-source state machine and flow (dependency)
+```yaml
+id: TODO-SFU-0022
+status: open
+owner: Adi, Nilay, Ashok
+due:
+priority:
+source: RAW-20261118-01
+quote: "Define and document the clock-source state machine"
+created: 2026-11-18
+```
+
+### TODO-SFU-0023 · Decide PL bitstream load from U-Boot or Linux (dependency)
+```yaml
+id: TODO-SFU-0023
+status: open
+owner: Ashok, Nilay
+due:
+priority:
+source: RAW-20261118-01
+quote: "Decide whether the PL bitstream should be loaded from U-Boot or Linux"
+created: 2026-11-18
+```
+
+### TODO-SFU-0024 · RFX DPC library upgrade for Yocto 2026.1 (dependency)
+```yaml
+id: TODO-SFU-0024
+status: open
+owner: Ashok, Nilay
+due:
+priority:
+source: RAW-20261118-01
+quote: "Upgrade and integrate the AMD RFX DPC libraries required for the Yocto 2026.1 environment"
+created: 2026-11-18
+```
+
+### TODO-SFU-0025 · Parallel PS/PL roadmap Q4 2026 to Q2 2027 (dependency)
+```yaml
+id: TODO-SFU-0025
+status: open
+owner: Dotan
+due:
+priority:
+source: RAW-20261118-01
+quote: "Compile the parallel PS/PL delivery roadmap and high-level milestones for Q4 2026 through Q2 2027"
+created: 2026-11-18
+```

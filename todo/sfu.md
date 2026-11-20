@@ -338,3 +338,15 @@ source: RAW-20261118-03
 quote: "Is it tomorrow afternoon OK for the sketch?"
 created: 2026-11-18
 ```
+
+### TODO-SFU-0029 · Send Adi the major service-flow diagram draft with OBG initialization parameters
+```yaml
+id: TODO-SFU-0029
+status: open
+owner: Marco
+due: later that day
+priority:
+source: RAW-20261120-01
+quote: "Send Adi a diagram draft of the major service flows, including the expected parameters for OBG initialization, for scope and detail-level feedback."
+created: 2026-11-20
+```

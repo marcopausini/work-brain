@@ -1,7 +1,7 @@
 ---
 title: SFU status — Yocto clock, register access, RTL strategy
 project: sfu
-updated: 2026-11-18
+updated: 2026-11-20
 ---
 
 ## Yocto clock quality
@@ -65,3 +65,38 @@ Petalinux 2025.2 already uses an upgraded version. [RAW-20261118-01: "Petalinux 
 Yocto 2026.1 needs the 2026.2 library. [RAW-20261118-01: "the Yocto 2026.1 environment requires an upgrade to the 2026.2 library"]
 Latest AMD drivers may be needed after the Vivado upgrade. [RAW-20261118-01: "the team may need to obtain the latest AMD drivers after the Vivado upgrade"]
 **Action (Ashok, Nilay):** Upgrade and integrate the RFX DPC libraries. [RAW-20261118-01: "Upgrade and integrate the AMD RFX DPC libraries required for the Yocto 2026.1 environment, using the appropriate 2026.2 library version"]
+
+## SFP rate compatibility (meeting, 2026-11-19)
+Link errors appear below the SFP's apparent 25 Gbit/s rating. [RAW-20261120-01: "Raúl reported link errors below the SFP’s apparent 25-Gbit/s rating"]
+Current SFP is not reliable at lower rates, perhaps around 22–23 Gbit/s. [RAW-20261120-01: "the current SFP appears to be rated for 25 Gbit/s but not reliably for lower rates, potentially around 22–23 Gbit/s"]
+At lower rates the CDR may fail to lock and cause errors in the five-PR BPMS setup. [RAW-20261120-01: "At lower rates, the CDR may fail to lock, producing errors in the five-PR BPMS setup."]
+Working and failing images share the one-lane GTY and Aurora design. [RAW-20261120-01: "both use the same one-lane GTY instantiation and Aurora"]
+Aurora output clock is set very high on purpose and not expected to operate. [RAW-20261120-01: "the Aurora output clock is intentionally set very high and is not expected to operate"]
+Commits are not yet fully reviewed. [RAW-20261120-01: "Raúl had not yet fully reviewed the commits"]
+Optics for arbitrary rates between 10 and 25 Gbit/s are uncommon. [RAW-20261120-01: "optics supporting arbitrary rates between 10 and 25 Gbit/s are uncommon"]
+Adi proposed 25 Gbit/s if the design is rate-agnostic. [RAW-20261120-01: "Adi proposed operating at 25 Gbit/s if the design is otherwise rate-agnostic"]
+That needs a check of Aurora clocking and of the 307.2 MHz clock. [RAW-20261120-01: "this would require checking Aurora clocking and whether the internal 307.2-MHz clock could remain unchanged"]
+**Action (Viswanadh):** Send Adi the SFP/CDR details for the expert. [RAW-20261120-01: "Send Adi the detailed SFP/CDR issue information so he can involve an Israel-based transceiver expert"]
+**Action (Raúl):** Compare working and failing designs. [RAW-20261120-01: "Review the commits and compare the working and failing designs, focusing on GTY/transceiver configuration changes before selecting specialized SFP hardware."]
+**Action (Raúl, Adi):** Assess 25 Gbps as an alternative. [RAW-20261120-01: "Assess whether operating at 25 Gbps, including the resulting Aurora and 307.2 MHz clocking implications, is a viable alternative to sourcing a tunable SFP."]
+
+## RF front-end integration readiness (meeting, 2026-11-19)
+Initial RFIP lab test uses CW inject, band gain, band Doppler and RFIP. [RAW-20261120-01: "the initial RFIP laboratory test is planned around the chain of CW inject, band gain, band Doppler, and RFIP"]
+Band Doppler is in spec and RTL work, due Monday or Tuesday, then handed to Marcelo. [RAW-20261120-01: "band Doppler was still in the module-specification and RTL-development phase, with completion targeted for Monday or Tuesday before handoff to Marcelo"]
+Band gain is already with Marcelo for testing. [RAW-20261120-01: "Band gain had already been sent to Marcelo for testing"]
+Roberto tested CW inject at block level and is verifying band gain. [RAW-20261120-01: "CW inject had been tested at block level by Roberto and that Roberto was verifying band gain"]
+Target: CW, gain and Doppler integrated at top level by end of the following week. [RAW-20261120-01: "have CW, gain, and Doppler integrated at the top level by the end of the following week"]
+Vivado/RTL project already supports incremental integration. [RAW-20261120-01: "the Vivado/RTL project is already structured for incremental integration"]
+CW inject can feed RFIP directly; bypass is a compile-time parameter. [RAW-20261120-01: "CW inject can feed RFIP directly, with bypass controlled by a compilation-time parameter rather than a runtime setting"]
+**Action (Viswanadh, Marcelo):** Finish band Doppler RTL, verify it, integrate the three blocks at top level. [RAW-20261120-01: "Complete the band Doppler RTL, hand it to Marcelo for block-level verification, and integrate the verified Doppler, gain, and CW blocks at the top level for initial RFIP testing."]
+
+## Yocto RFDC enablement (meeting, 2026-11-19)
+Two items requested from Ori: bitstream-swap utilities and RFDC support in Yocto. [RAW-20261120-01: "two requested items from Ori: FPGA utilities for swapping bitstreams without restarting Linux, and RFDC libraries, drivers, and scripts integrated into Yocto"]
+Bitstream-swapping utility is available. [RAW-20261120-01: "The bitstream-swapping utility was already available"]
+Yocto image with RFDC integration expected around Monday. [RAW-20261120-01: "S expected a Yocto image containing the RFDC integration within a couple of days, approximately by Monday"]
+Init and configuration scripts are developed and tested in PetaLinux. [RAW-20261120-01: "the initialization and configuration scripts had already been developed and tested in PetaLinux"]
+Sequence: clock configuration, bitstream swapping and RFDC, then Lua and C. [RAW-20261120-01: "clock configuration, FPGA bitstream swapping and RFDC support, followed by Lua and C infrastructure"]
+RFIP support and FPGA utilities are the basic prerequisites. [RAW-20261120-01: "RFIP support and FPGA utilities are the basic prerequisites for moving forward"]
+**Action (S):** Finish the Yocto RFDC integration and deliver a lab image. [RAW-20261120-01: "Complete the Yocto integration of the RFDC libraries, drivers, scripts, and provided bitstream/XSA, then deliver an image for lab testing."]
+**Action (S):** Validate the RFDC scripts on Yocto against PetaLinux. [RAW-20261120-01: "Test the RFDC scripts and initialization functionality on the delivered Yocto image and confirm whether it works as it did in PetaLinux."]
+**Action (Adi):** Confirm priority and timeline with Ori and Dotan. [RAW-20261120-01: "Confirm with Ori and Dotan that the Yocto RFDC integration has the required priority and timeline."]

@@ -1,7 +1,7 @@
 ---
 title: SFU software flows — service types and device bring-up
 project: sfu
-updated: 2026-11-18
+updated: 2026-11-20
 ---
 
 ## Service-type flow
@@ -104,3 +104,12 @@ A sketch of the flow content comes first, kept not over-detailed. [RAW-20261118-
 Diagrams are requested in PlantUML so the CPBF team can reuse them. [RAW-20261118-03: "Could you have Claude to detail it with puml format? this could be later handy as used with CPBF team"]
 All diagrams are made in PlantUML. [RAW-20261118-03: "Yes I am using for all diagram plantUML"]
 Sketch is due tomorrow afternoon, accepted. [RAW-20261118-03: "Is it tomorrow afternoon OK for the sketch?"]
+
+## Service-flow diagram scope (meeting, 2026-11-19)
+Marco prepares the bring-up and cloud configuration flows. [RAW-20261120-01: "Marco is preparing the bring-up and cloud configuration flows"]
+Adi asked for an early diagram of major flows and required parameters. [RAW-20261120-01: "Adi asked for an early diagram focused on major service flows and required parameters"]
+Immediate scope is major flows and top-level behaviour, not every implementation detail. [RAW-20261120-01: "the immediate focus should be the major flows and their top-level behavior, rather than defining every underlying implementation detail"]
+Top-level flow names stages such as OBG initialization and the parameters each needs. [RAW-20261120-01: "a top-level flow should identify stages such as OBG initialization or OBG-link setup and define the parameters required at those stages"]
+Detailed implementation of the underlying flow comes in a later phase. [RAW-20261120-01: "Detailed implementation of the underlying flow could be addressed in a later phase"]
+Raúl may contribute to the OBG initialization flow. [RAW-20261120-01: "with Raúl potentially contributing to the OBG initialization flow"]
+**Action (Marco, due later that day):** Send Adi a draft diagram, even if incomplete. [RAW-20261120-01: "send a draft diagram later that day, even if incomplete"]

@@ -1,0 +1,88 @@
+Hi Adi Michaeli, this is the adapter come converter that i was talking about. 
+ 
+FS.com - FS | Al Infrastructure, Data Center, Enterprise Networking and Software Solutions - have currently in lab which we assume could be a problem.
+ 
+There is a customized version(BOX technology it seems, but not sure how to bypass the re-timer)
+ 
+FS.com - FS | Al Infrastructure, Data Center, Enterprise Networking and Software Solutions
+
+The first link is the converter, right Viswa?
+ 
+We think that the issue might be with this one (your second link): https://www.fs.com/es/products/155193.html
+ 
+Here is the datasheet: https://resource.fs.com/mall/resource/sfp-25gmlr-31-datasheet.pdf
+ 
+Viswa, do we know if the fiber is single-mode? Just in case
+ 
+ 
+Ok. thats my bad. I only sent converter. Below is the SFP28 device we are using in the lab. 
+ 
+FS.com - FS | Al Infrastructure, Data Center, Enterprise Networking and Software Solutions
+ 
+Raúl Lesma
+Viswa, do we know if the fiber is single-mode? Just in case
+Yes its a single mode fiber.
+ 
+Raúl Lesma it is not working for you with 19G ?
+Have you verified you're using the correct link GT out of the four and other settings such as polarity ...
+ 
+no it isn't
+ 
+yes, I verified we are using GTY 128 which corresponds to cage 1
+ 
+We were using cage 0 originally
+ 
+Opposite i think Raul.
+ 
+oh, we are using cage 0 and were using cage 1 originally?
+ 
+That's correct.
+ 
+thanks for the correction
+
+
+ just to clarigy: Now we are using QSPF cage A, we were using B originally
+ 
+
+
+Hello Good morning all, 
+I'm not sure how much the petalinux images which I'm providing are being are fruitful for you guys 
+but I'm attaching an image version with full LUA support. 
+ 
+The additional files in the tftp boot folder includes 
+/ral folder -> contains yaml files related to OBG links
+/lua folder -> LUA scripts they read the OBG block ID, then bring up lane 0 of the fiber link step by step
+ 
+The following are the instructions to use the setup 
+PC: set the TFTP root to tftp boot folder. and set the server ipaddress in tftpd64 
+Boot the board. On the serial console run:
+rfx-net-up <board_ip>/24 <pc_ip>
+rfx-ral-sync this command will fetch the ral files from the tftp folder
+
+Expect: All checks passed
+lua -e 'local r=require("rfx_ral"); print(r.version, r.default())'
+
+Expect: 1.0.0 rfx_ral table (22 windows)
+devmem 0xA0000000 32
+
+Expect: 0x4F42474C
+PC, go to the lua folder and copy them to board using following commands, 
+ssh root@<board_ip> mkdir -p /opt/rfx/lua /opt/rfx/lib
+scp -r rfx_boot.lua lib lua root@<board_ip>:/opt/rfx/
+
+if you face issue use this command prior to these 2 above command ssh-keygen -R 192.168.7.101
+Board: lua /opt/rfx/lua/tests/run_obg.lua
+
+Expect: 25 passed, 0 failed
+Board: lua /opt/rfx/lua/cli/obg_lane0_lab.lua id
+
+Expect: BLOCK_ID = 0x4F42474C
+Only if all is good: lua /opt/rfx/lua/cli/obg_lane0_lab.lua A
+
+Expect: SEQUENCE A DONE
+ 
+rfx-beta-0.1.22 1.7z
+
+Hi Bikas, they are! Phy prbs is working with pma loopback, so registers, clocks and rtl work! Now we have issues with the fiber and sfp, we believe 
+ 
+I have my own script with a sequence for aurora and another one for phy prbs

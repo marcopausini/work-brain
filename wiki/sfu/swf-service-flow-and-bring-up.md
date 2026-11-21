@@ -2,6 +2,8 @@
 title: SFU software flows — service types and device bring-up
 project: sfu
 updated: 2026-11-20
+summary: "SFU software flows: service-type flow, scenario model, device bring-up, initialization and configuration"
+keywords: SWF, software flow, service flow, service type, scenario, bring-up, initialization, static configuration, PL loading, clock source
 ---
 
 ## Service-type flow

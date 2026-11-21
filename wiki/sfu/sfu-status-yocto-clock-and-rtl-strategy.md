@@ -2,6 +2,8 @@
 title: SFU status — Yocto clock, register access, RTL strategy
 project: sfu
 updated: 2026-11-20
+summary: "SFU status: Yocto clock, register access, RTL integration and test strategy, RFDC, SFP and fiber link"
+keywords: SFU status, Yocto, PetaLinux, 10.24 MHz, clock, register access, RTL integration, RFX DPC, SFP, fiber, RF front-end, RFDC
 ---
 
 ## Yocto clock quality

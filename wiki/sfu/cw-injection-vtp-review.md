@@ -2,6 +2,8 @@
 title: CW injection block — VTP review and spec strategy
 project: sfu
 updated: 2026-11-18
+summary: "CW injection block: VTP review, verification environment and assertions, machine-readable spec, telemetry branch"
+keywords: CW injection, continuous wave, NCO, VTP, verification, assertions, machine-readable spec, requirements, cw-inject-telemetry
 ---
 
 ## CW injection block

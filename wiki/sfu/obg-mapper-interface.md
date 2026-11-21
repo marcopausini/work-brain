@@ -2,6 +2,8 @@
 title: OBG to mapper interface — 72-bit plus sideband vs 64-bit stream
 project: sfu
 updated: 2026-11-17
+summary: "OBG to mapper interface: 72-bit plus sideband vs 64-bit stream, CMT transport, OBG frame and ICD"
+keywords: OBG, mapper, interface, 72-bit, 64-bit, sideband, CMT, ICD, bitstream, frame
 ---
 
 ## Responsibilities

@@ -2,6 +2,8 @@
 title: SFU single-top, specs, stub and lab planning (status 2026-11-03)
 project: sfu
 updated: 2026-11-17
+summary: "SFU single-top design, specs, stub and filter bank, Vivado upgrade and DCU lab planning"
+keywords: SFU, single-top, RFA-lab, OBG-lab, stub, filter bank, Vivado, DCU, lab
 ---
 
 ## Single-top FPGA design

@@ -2,6 +2,8 @@
 title: BPMS 1.0 workplan alignment — Q2 2027 IoT target
 project: sfu
 updated: 2026-11-18
+summary: "BPMS 1.0 workplan for the Q2 2027 IoT target: OBG and SFU milestones, drivers, MNC scope, sprint governance"
+keywords: BPMS, IoT, Q2 2027, workplan, OBG, SFU milestones, MNC, tracker, capture, playback, loopback, sprint, ASIC validation
 ---
 
 ## Q2 2027 IoT target

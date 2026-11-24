@@ -26,8 +26,8 @@ A filter bank needs a minimum stop time before a new start, as of 2026-11-07. [R
 An early start takes effect late, as of 2026-11-07. [RAW-20261124-01: "A start that comes earlier shall take effect late, never with a defect"]
 `filter_bank_synth` wrapper: restart guard, FB `enable` low ≥ 12 clocks after a fall, as of 2026-11-07. [RAW-20261124-01: "`filter_bank_synth` wrapper | Restart guard: FB `enable` low ≥ 12 clocks after a fall"]
 `filter_bank_analysis` wrapper: restart guard, FB `enable` low ≥ 37 clocks after a fall, as of 2026-11-07. [RAW-20261124-01: "`filter_bank_analysis` wrapper | FB `enable` = input `tvalid`, with the restart guard: FB `enable` low ≥ 37 clocks after a fall"]
-`filter_bank_synth` stop takes 44 clocks, as of 2026-11-07. [RAW-20261124-01: "44 clocks; content of these beats not stated (G0-3)"]
-`filter_bank_analysis` stop takes 1 clock and the frame in flight has no closing `tlast`, as of 2026-11-07. [RAW-20261124-01: "1 clock; the sub-band frame in flight has no closing `tlast`"]
+`filter_bank_synth`: 44 clocks, content of these beats not stated, as of 2026-11-07. [RAW-20261124-01: "`filter_bank_synth` | 4,201 clocks | 44 clocks; content of these beats not stated (G0-3)"]
+`filter_bank_analysis`: 1 clock, the sub-band frame in flight has no closing `tlast`, as of 2026-11-07. [RAW-20261124-01: "`filter_bank_analysis` | 4,204 clocks (trace) | 1 clock; the sub-band frame in flight has no closing `tlast`"]
 Start does not depend on 1PPS, as of 2026-11-07. [RAW-20261124-01: "Start shall not depend on 1PPS"]
 After `dsp_rst` both datapaths are DISABLED, as of 2026-11-07. [RAW-20261124-01: "After `dsp_rst`, every control and configuration field is cleared, `ENABLE_DL` and `ENABLE_UL` included: both datapaths are DISABLED until SW writes them again."]
 
@@ -47,7 +47,7 @@ The ICD holds only what crosses the wire, as of 2026-11-01. [RAW-20261124-02: "t
 
 ## Superseded
 superseded, as of 2026-11-01: module state is the five-state FSM IDLE, WAIT_FIRST, RUN, WAIT_LAST, FLUSH; the WAIT_LAST and FLUSH states conflict with "Stop shall not flush" (2026-11-07). [RAW-20261124-02: "**module state**: IDLE, WAIT_FIRST, RUN, WAIT_LAST, FLUSH (the FSM)"]
-superseded, as of 2026-11-01: a module always sends a whole number of frames, with reset as the one cut; stop now also cuts frames in flight (2026-11-07). [RAW-20261124-02: "a module always sends a whole number of frames"]
+superseded, as of 2026-11-01: a module always sends a whole number of frames. [RAW-20261124-02: "a module always sends a whole number of frames"]
 superseded, as of 2026-10-16: every DSP-datapath stream marks the last beat of a FRAME with `tlast`; on `streaming_bus` there is no frame (2026-11-07). [RAW-20261124-03: "Every DSP-datapath AXI4-Stream marks a FRAME's last beat with `tlast`."]
 superseded, as of 2026-10-16: one five-state ENABLE FSM in every module with FLUSH; stop now does not flush (2026-11-07). [RAW-20261124-03: "One `ENABLE` field drives one five-state FSM."]
 superseded, as of 2026-10-16: WAIT_LAST ends on the module's own input `tlast`; no frame on `streaming_bus` (2026-11-07). [RAW-20261124-03: "--own input tlast-->"]

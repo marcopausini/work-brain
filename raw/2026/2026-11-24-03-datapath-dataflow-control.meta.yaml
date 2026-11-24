@@ -1,0 +1,11 @@
+id: RAW-20261124-03
+received: 2026-11-24
+type: legacy
+title: "Datapath dataflow control decision v0.7"
+project: sfu
+sha256: 622f0a3e7966228e179f876c2d6732c9e6618e2cf3ec3f31fdd5a1d5aa034094
+source: "notes/decisions/decision--datapath-dataflow-control.md@109fdff"
+source_repo: work-area
+source_date: 2026-10-16
+origin: CAT-WA-0750
+source_sha256: 622f0a3e7966228e179f876c2d6732c9e6618e2cf3ec3f31fdd5a1d5aa034094

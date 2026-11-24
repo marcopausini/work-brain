@@ -1,0 +1,11 @@
+id: RAW-20261124-01
+received: 2026-11-24
+type: legacy
+title: "DSP dataflow synthesis S.1 v2"
+project: sfu
+sha256: 3b58798c728277848ee3c15341961dd67e1b4f1a0f032bfead5e53c9f0f497fb
+source: "notes/system/dsp-dataflow/synthesis.md@109fdff"
+source_repo: work-area
+source_date: 2026-11-07
+origin: CAT-WA-0939
+source_sha256: 3b58798c728277848ee3c15341961dd67e1b4f1a0f032bfead5e53c9f0f497fb

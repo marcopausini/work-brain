@@ -1,0 +1,11 @@
+id: RAW-20261124-02
+received: 2026-11-24
+type: legacy
+title: "DSP datapath g1b rows terms"
+project: sfu
+sha256: 8ae3c644fde6b89a59cac37e698cd3826ed7171fc5b0fc262d10194de00e9d3d
+source: "notes/decisions/dsp-datapath/g1b-rows.md@109fdff"
+source_repo: work-area
+source_date: 2026-11-01
+origin: CAT-WA-0753
+source_sha256: 8ae3c644fde6b89a59cac37e698cd3826ed7171fc5b0fc262d10194de00e9d3d

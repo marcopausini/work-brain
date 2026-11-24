@@ -350,3 +350,15 @@ source: RAW-20261120-01
 quote: "Send Adi a diagram draft of the major service flows, including the expected parameters for OBG initialization, for scope and detail-level feedback."
 created: 2026-11-20
 ```
+
+### TODO-SFU-0030 · Update the FAD to remove tlast on the time-domain interface and the flush FSM (as of 2026-11-01)
+```yaml
+id: TODO-SFU-0030
+status: open
+owner:
+due:
+priority:
+source: RAW-20261124-02
+quote: "`ENABLE` and the FSM stay in FAD §3.4 (N3)"
+created: 2026-11-24
+```

@@ -753,10 +753,10 @@ Source `/workarea/apaweuc1svm02/marco.pausini/fpga-team/work-area` at `109fdff`;
 | CAT-WA-0747 | `notes/decisions/2026-09-16--decision-note--swf-lua-layering.md` | 109fdff | 2026-10-16 | md | 15032 |  | listed |  |  |
 | CAT-WA-0748 | `notes/decisions/2026-10-13--decision-note--sw-impl-c-drivers-lua-lab.md` | 109fdff | 2026-10-16 | md | 7530 |  | listed |  |  |
 | CAT-WA-0749 | `notes/decisions/cmt-v06-09-decisions.md` | 109fdff | 2026-10-16 | md | 9970 |  | listed |  |  |
-| CAT-WA-0750 | `notes/decisions/decision--datapath-dataflow-control.md` | 109fdff | 2026-10-16 | md | 20936 |  | listed |  |  |
+| CAT-WA-0750 | `notes/decisions/decision--datapath-dataflow-control.md` | 109fdff | 2026-10-16 | md | 20936 |  | distilled | wiki/sfu/dsp-datapath-dataflow.md | RAW-20261124-03 |  |
 | CAT-WA-0751 | `notes/decisions/decision--rule-homes-and-plugin-boundary.md` | 109fdff | 2026-10-16 | md | 7274 |  | listed |  |  |
 | CAT-WA-0752 | `notes/decisions/dsp-datapath/g1a-brief.md` | 109fdff | 2026-11-01 | md | 6259 |  | listed |  |  |
-| CAT-WA-0753 | `notes/decisions/dsp-datapath/g1b-rows.md` | 109fdff | 2026-11-01 | md | 2690 |  | listed |  |  |
+| CAT-WA-0753 | `notes/decisions/dsp-datapath/g1b-rows.md` | 109fdff | 2026-11-01 | md | 2690 |  | distilled | wiki/sfu/dsp-datapath-dataflow.md | RAW-20261124-02 | TODO-SFU-0030 |
 | CAT-WA-0754 | `notes/decisions/dsp-datapath/options.md` | 109fdff | 2026-11-07 | md | 6240 |  | listed |  |  |
 | CAT-WA-0755 | `notes/decisions/obg-link-tx-clock-decision.md` | 109fdff | 2026-10-16 | md | 2212 |  | listed |  |  |
 | CAT-WA-0756 | `notes/decisions/plugin-pilot-p4-stop-rulings.md` | 109fdff | 2026-10-16 | md | 6866 |  | listed |  |  |
@@ -942,7 +942,7 @@ Source `/workarea/apaweuc1svm02/marco.pausini/fpga-team/work-area` at `109fdff`;
 | CAT-WA-0936 | `notes/system/dsp-dataflow/lessons/L4-fb-edge.md` | 109fdff | 2026-11-03 | md | 13865 |  | listed |  |  |
 | CAT-WA-0937 | `notes/system/dsp-dataflow/lessons/L5-mapper-fb.md` | 109fdff | 2026-11-03 | md | 7647 |  | listed |  |  |
 | CAT-WA-0938 | `notes/system/dsp-dataflow/lessons/L6-enable-model.md` | 109fdff | 2026-11-03 | md | 8471 |  | listed |  |  |
-| CAT-WA-0939 | `notes/system/dsp-dataflow/synthesis.md` | 109fdff | 2026-11-07 | md | 12645 |  | listed |  |  |
+| CAT-WA-0939 | `notes/system/dsp-dataflow/synthesis.md` | 109fdff | 2026-11-07 | md | 12645 |  | distilled | wiki/sfu/dsp-datapath-dataflow.md | RAW-20261124-01 | TODO-SFU-0030 |
 | CAT-WA-0940 | `notes/system/dsp-datapath/L1-chain-classes.md` | 109fdff | 2026-11-07 | md | 3979 |  | listed |  |  |
 | CAT-WA-0941 | `notes/system/dsp-datapath/L2-on-off.md` | 109fdff | 2026-11-07 | md | 14977 |  | listed |  |  |
 | CAT-WA-0942 | `notes/system/dsp-datapath/L3-dl.md` | 109fdff | 2026-11-07 | md | 10664 |  | listed |  |  |

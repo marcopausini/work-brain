@@ -2,8 +2,8 @@
 title: SFU status — Yocto clock, register access, RTL strategy
 project: sfu
 updated: 2026-11-24
-summary: "SFU status: Yocto clock, register access, RTL integration and test strategy, RFDC, SFP and fiber link"
-keywords: SFU status, Yocto, band Doppler, band gain, bitstream, verification, Ori, PetaLinux, 10.24 MHz, clock, register access, RTL integration, RFX DPC, SFP, fiber, RF front-end, RFDC
+summary: "SFU status: Yocto clock, register access, RTL integration and test strategy, RFDC, XSA hand-off for Yocto bring-up, SFP and fiber link, RFx lab setups"
+keywords: SFU status, Yocto, band Doppler, band gain, bitstream, verification, Ori, PetaLinux, 10.24 MHz, clock, register access, RTL integration, RFX DPC, SFP, fiber, RF front-end, RFDC, XSA, xsa, bit file, rfdc_in_bd, Bikas, Uri, vm/top-integration-Milestone1, RFx setups, COM6, COM7, Teraterm
 ---
 
 ## Yocto clock quality
@@ -129,3 +129,22 @@ Viswa built a bitstream for Bikas to integrate into Yocto. [RAW-20261124-07: "Vi
 The RFDC-library integration issue in the Yocto build is resolved. [RAW-20261124-07: "the RFDC-library integration issue affecting the Yocto build had been resolved"]
 **Action (Ori):** Issue the official Yocto release with documentation. [RAW-20261124-07: "Issue the official Yocto release with supporting documentation for the existing flow after the RFDC-library integration fix is incorporated."]
 **Action (Nilay):** Update RFIF ticket statuses. [RAW-20261124-07: "Update the RFIF-related ticket statuses and move completed tickets to Done."]
+
+## RFDC XSA and Yocto bring-up (chat, 2026-11-19 to 2026-11-24)
+Uri is trying to make yoco with RFDC support. [RAW-20261124-08: "Uri is trying to make yoco with rfdc support"]
+Bikas asked for an XSA and bit file with RFDC support, preferably in block diagram. [RAW-20261124-08: "can you point me to xsa and bit file which has rfdc support in it, preferably in block diagram."]
+Bikas asked for both versions. [RAW-20261124-08: "may be you can give us both versions"]
+Viswanadh offered his backup for Bikas to try. [RAW-20261124-08: "I have this in my back-up. May be you can try once."]
+Backup folder: bitstream_bkp/sfu/rfdc_in_bd. [RAW-20261124-08: "bitstream_bkp/sfu/rfdc_in_bd"]
+Viswanadh tagged it for a decision at Yocto level. [RAW-20261124-08: "Tagging it for further decision making at Yocto level"]
+Viswanadh and Bikas thought to re-initiate this. [RAW-20261124-08: "Me and Bikas were discussing and thought to re-initiate this"]
+Branch vm/top-integration-Milestone1 has all modules required for initial testing. [RAW-20261124-08: "vm/top-integration-Milestone1 branch do have all the modules that are required for our initial testing"]
+That holds provided band_doppler and band_gain clear DV verification. [RAW-20261124-08: "Provided, band_doppler and band_gain clear DV verification."]
+**Action (Viswanadh):** Run the bitstream flow to generate the .xsa for Yocto bring-up. [RAW-20261124-08: "I am running bitstream flow to generate .xsa which you can use for Yocto bring-up"]
+Register or address level changes are not expected, apart from bugs DV finds. [RAW-20261124-08: "there might not be any register/address level changes"]
+Viswanadh judges the .xsa safe to use for Yocto bring-up. [RAW-20261124-08: "So, you can safely use that."]
+Raúl and Marco are the contacts for the flow until Viswanadh returns next week. [RAW-20261124-08: "You can approach Raul/Marco for any further assistance in this flow till I return back next week (hopefully)."]
+Two RFx setups are working. [RAW-20261124-08: "we have 2 RFx setups working"]
+Both run on the same PC, so they need different COM ports. [RAW-20261124-08: "Got to choose different com ports"]
+Ports: COM6 and COM7 in Teraterm. [RAW-20261124-08: "COM6 and COM7 in Teraterm"]
+Both boards are up and running. [RAW-20261124-08: "Both the boards are up and running."]

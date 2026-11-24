@@ -41,7 +41,7 @@ Procured SFPs support 10 or 25 Gb/s, the OBG rate is about 19 Gb/s. [RAW-2026112
 Tests at 24.5 Gb/s worked with IBERT and an alternate clock. [RAW-20261124-06: "Tests at 24.5 Gb/s worked with IBERT and an alternate clock"]
 Adi outlined two options, the first is to continue at about 19 Gb/s and obtain an SFP that supports it. [RAW-20261124-06: "Adi outlined two options: continue with an approximately 19-Gb/s design and obtain an SFP that supports it"]
 Adi's second option is standard 25-Gb/s SFPs with the OBG rate moved to a nearby CPRI-related rate, about 24.3 Gb/s. [RAW-20261124-06: "Adi outlined two options: continue with an approximately 19-Gb/s design and obtain an SFP that supports it, or use standard 25-Gb/s SFPs and adapt the OBG line rate to a nearby CPRI-related rate such as approximately 24.3 Gb/s"]
-Adi: the rate need not be an exact multiple. [RAW-20261124-06: "Adi said it need not be an excessively strict exact multiple"]
+Adi: the rate need not be an excessively strict exact multiple. [RAW-20261124-06: "Adi said it need not be an excessively strict exact multiple"]
 Purnachandra: some modules offer CDR bypass with claimed BER near 10^-12, impact to be measured on target boards. [RAW-20261124-06: "Purnachandra said some candidate modules offer CDR bypass and claim a bit-error rate near 10^-12, but the actual impact must be measured on the target boards"]
 Raúl and Shlomi: CDR exists to reduce errors, so bypassing it may degrade performance. [RAW-20261124-06: "Raúl and Shlomi raised the concern that CDR exists to reduce errors, so bypassing it may degrade performance"]
 The team did not conclude that CDR bypass is acceptable. [RAW-20261124-06: "the team did not conclude that this was acceptable"]

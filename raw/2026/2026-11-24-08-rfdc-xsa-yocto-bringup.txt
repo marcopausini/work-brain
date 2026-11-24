@@ -1,0 +1,33 @@
+this extract from Team Chat
+
+[19 Nov 2026, 04:47] S Bikas Acharyya (Contractor):
+@Viswanadh, Uri is trying to make yoco with rfdc support can you point me to xsa and bit file which has rfdc support in it, preferably in block diagram.
+
+[19 Nov 2026, 04:47] S Bikas Acharyya (Contractor):
+may be you can give us both versions and will see how to deal with it.
+
+[19 Nov 2026, 07:51] Viswanadh Mandapaka:
+Hi Bikas.
+
+[19 Nov 2026, 07:52] Viswanadh Mandapaka:
+Let me check whether i still have the one i ran before or not.
+
+[19 Nov 2026, 07:54] Viswanadh Mandapaka:
+Hi Bikas. I have this in my back-up. May be you can try once.
+/workarea/apaweuc1svm02/viswanadh.mandapaka/bpms/bpms-sfu-fpga-design/prj/build/bitstream_bkp/sfu/rfdc_in_bd
+
+[19 Nov 2026, 17:34] Raúl Lesma:
+Welcome to the design group Gabriel!
+
+[24 Nov 2026, 11:05] Viswanadh Mandapaka:
+Tagging it for further decision making at Yocto level (Me and Bikas were discussing and thought to re-initiate this)
+
+[24 Nov 2026, 11:34] Viswanadh Mandapaka:
+Hi,
+vm/top-integration-Milestone1 branch do have all the modules that are required for our initial testing. Provided, band_doppler and band_gain clear DV verification.
+@S Bikas Acharyya (Contractor), I am running bitstream flow to generate .xsa which you can use for Yocto bring-up. Apart from some bugs that DV team finds, there might not be any register/address level changes. So, you can safely use that.
+You can approach Raul/Marco for any further assistance in this flow till I return back next week (hopefully).
+
+[24 Nov 2026, 11:48] Viswanadh Mandapaka:
+BTW, we have 2 RFx setups working. But running on same PC. Got to choose different com ports
+COM6 and COM7 in Teraterm. Both the boards are up and running.

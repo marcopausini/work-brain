@@ -1,0 +1,107 @@
+Subject	Re: MoM: Importance of CDR for OBG
+Link to Outlook Item	Click here
+From	Marco Pausini
+To	Anudeep Nethi; Adi Michaeli; Purnachandra K. R; Raúl Lesma; Nilay Bhandare
+Cc	Shlomi Kulik
+Sent	11/24/2026, 9:06:05 PM
+
+
+From the SFU side,
+
+
+Same symmetric considerations hold:
+
+
+	1. clk_aurora_user = lane-rate / 64              : 307.2 MHz -> 384 Mhz.
+	2. recovered clock                                               : 307.2 MHz -> 384 Mhz.
+	3. GTY ref-clock (jitter-cleaner output)      : 307.2 MHz -> 384 Mhz.  (1:1 loop as today; QPLL N=32 unchanged; all clocks locked to the recovered clock)
+
+
+So, the implication is timing-closure at 384 MHz
+
+
+If that should become a problem:
+	• the Aurora core stays at 384 MHz
+	• the framer/deframer runs at a lower clock:
+	
+		1.   307.2 MHz x 64 bits                   :  MMCM 384 x 4/5, async FIFO
+		2.   192    MHz x 128 bits                :   384 / 2 BUFG_GT, synchronous
+
+
+
+
+
+
+From: Anudeep Nethi <anudeep.nethi@ast-science.com>
+Sent: Tuesday, November 24, 2026 8:41 PM
+To: Adi Michaeli <adi.michaeli@ast-science.com>; Purnachandra K. R <purnachandra.kr@ast-science.com>; Marco Pausini <marco.pausini@ast-science.com>; Raúl Lesma <raul.lesma@ast-science.com>; Nilay Bhandare <nbhandare@ast-science.com>
+Cc: Shlomi Kulik <skulik@ast-science.com>
+Subject: Re: MoM: Importance of CDR for OBG 
+ 
+Hi @Adi Michaeli,
+
+
+From the DCU perspective, changing the line rate requires the following clocking architecture updates.
+
+
+	• The Si5344 reference clock remains unchanged at 245.76 Mhz.
+	• With the LPCLL multiplier changing from x80 to x100, the user and recovered clocks increase from 307.2 MHz to 384 Mhz.
+	• In the new scheme, the recovered clocks are 245.76 MHz for CPRI and 384 MHz for Aurora.
+	
+		○ The recovered clock supplied to the Si5344 also changes from 30.72 MHz to 7.68 MHz to maintain a common divider.
+
+
+In summary, the main DCU clocking change is the recovered clock increasing from 307.2 MHz to 384 MHz. This appears feasible, and the jitter cleaner should support it for both the primary and secondary clock modes we discussed in DCU.
+
+
+The internal architecture of obg still needs further evaluation for the aspects of timing, which is common to both DCU and SFU.
+
+
+Thanks,
+Anudeep
+
+
+From: Adi Michaeli <adi.michaeli@ast-science.com>
+Sent: Tuesday, November 24, 2026 8:27 PM
+To: Purnachandra K. R <purnachandra.kr@ast-science.com>; Anudeep Nethi <anudeep.nethi@ast-science.com>; Marco Pausini <marco.pausini@ast-science.com>; Raúl Lesma <raul.lesma@ast-science.com>; Nilay Bhandare <nbhandare@ast-science.com>
+Cc: Shlomi Kulik <skulik@ast-science.com>
+Subject: Re: MoM: Importance of CDR for OBG 
+ 
++ @Nilay Bhandare
+
+
+Thanks Purna,
+
+
+I think we need to evaluate the architectural implication of revising the clocking structure, internal and external, in order to conclude this topic.
+
+
+From: Purnachandra K. R <purnachandra.kr@ast-science.com>
+Sent: Tuesday, November 24, 2026 1:55 PM
+To: Anudeep Nethi <anudeep.nethi@ast-science.com>; Marco Pausini <marco.pausini@ast-science.com>; Raúl Lesma <raul.lesma@ast-science.com>
+Cc: Adi Michaeli <adi.michaeli@ast-science.com>; Shlomi Kulik <skulik@ast-science.com>
+Subject: MoM: Importance of CDR for OBG 
+ 
+Hei All, namaste
+
+
+Please find below the MoM from today's discussion on the importance of CDR for OBG.
+
+
+Key Points
+	• Vendors can provide modules with CDR disabled, but this introduces uncertainty around jitter tolerance, BER, optical distance, qualification, and vendor dependency.
+	• A custom CDR solution for 19.6 Gb/s is possible but has cost, lead-time, and volume concerns.
+	• Preferred alternative is to change the OBG line rate to 24.576 Gb/s, enabling the use of standard/off-the-shelf optical modules.
+	• 24.576 Gb/s provides clean clock relationships: 245.76 MHz x100, 307.2 MHz x80, and 384 MHz x64.
+	• Testing at approximately 24.5 Gb/s has already passed using both GTY-based testing and IBERT.
+	• Main design consideration is timing at 384 MHz and verification of the SFU jitter-cleaner/clocking scheme.
+Conclusion
+Proceed with evaluating 24.576 Gb/s using off-the-shelf optics as the preferred direction, subject to clocking/timing verification and alignment from @Adi & @Shlomi.
+
+
+Actions
+	• Verify SFU jitter-cleaner/clock compatibility at the proposed rate.
+	• Evaluate OBG timing closure at 384 MHz.
+	• Get stakeholder alignment on changing the OBG line-rate definition.
+Regards,
+PCKR

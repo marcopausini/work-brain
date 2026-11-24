@@ -362,3 +362,27 @@ source: RAW-20261124-02
 quote: "`ENABLE` and the FSM stay in FAD §3.4 (N3)"
 created: 2026-11-24
 ```
+
+### TODO-SFU-0031 · Verify SFU jitter-cleaner/clock compatibility at 24.576 Gb/s
+```yaml
+id: TODO-SFU-0031
+status: open
+owner:
+due:
+priority:
+source: RAW-20261124-05
+quote: "Verify SFU jitter-cleaner/clock compatibility at the proposed rate."
+created: 2026-11-24
+```
+
+### TODO-SFU-0032 · Evaluate OBG timing closure at 384 MHz
+```yaml
+id: TODO-SFU-0032
+status: open
+owner:
+due:
+priority:
+source: RAW-20261124-05
+quote: "Evaluate OBG timing closure at 384 MHz."
+created: 2026-11-24
+```

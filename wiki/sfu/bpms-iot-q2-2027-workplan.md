@@ -1,7 +1,7 @@
 ---
 title: BPMS 1.0 workplan alignment — Q2 2027 IoT target
 project: sfu
-updated: 2026-11-18
+updated: 2026-11-24
 summary: "BPMS 1.0 workplan for the Q2 2027 IoT target: OBG and SFU milestones, drivers, MNC scope, sprint governance"
 keywords: BPMS, IoT, Q2 2027, workplan, OBG, SFU milestones, MNC, tracker, capture, playback, loopback, sprint, ASIC validation
 ---
@@ -88,3 +88,10 @@ Components are tested and integrated progressively, not after all software. [RAW
 Dotan compiles deliverables for Q4 2026, Q1 2027 and possibly Q2 2027. [RAW-20261118-01: "Dotan is compiling deliverables for Q4 2026, Q1 2027, and potentially Q2 2027"]
 Roadmap carries parallel PS and PL tasks and milestone groups. [RAW-20261118-01: "parallel tasks and milestone groupings for PS and PL deliverables"]
 **Action (Dotan):** Compile the parallel PS/PL roadmap. [RAW-20261118-01: "Compile the parallel PS/PL delivery roadmap and high-level milestones for Q4 2026 through Q2 2027"]
+
+## Sprint goal realignment (meeting, 2026-11-24)
+**Decision (meeting, 2026-11-24):** The sprint refocuses on 5G PRBS/BPMS and the line-rate, Aurora and framer/deframer updates; OBG initialization and related PRBS items are removed. [RAW-20261124-07: "Nilay and Raúl agreed to refocus the current sprint on completing 5G PRBS/BPMS work and the line-rate, Aurora, and framer/deframer updates, while removing OBG initialization and related PRBS items that would distract from the revised priorities."]
+Reason: line-rate and clocking work takes the time left in the sprint. [RAW-20261124-07: "the expected line-rate and clocking work would consume the available time before the sprint ends"]
+**Action (Nilay):** Edit the sprint goals and remove the displaced epics. [RAW-20261124-07: "Nilay agreed to edit the sprint goals and remove the epics associated with OBG initialization and the other displaced work."]
+Viswanadh: final goals account for decisions from Adi and Shlomi. [RAW-20261124-07: "the final goals should account for decisions from Adi and Shlomi"]
+Goals are aligned after the line-rate discussion is settled. [RAW-20261124-07: "Nilay indicated that the goals would be aligned after the line-rate discussion is settled"]

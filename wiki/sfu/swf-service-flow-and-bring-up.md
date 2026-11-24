@@ -1,9 +1,9 @@
 ---
 title: SFU software flows — service types and device bring-up
 project: sfu
-updated: 2026-11-20
+updated: 2026-11-24
 summary: "SFU software flows: service-type flow, scenario model, device bring-up, initialization and configuration"
-keywords: SWF, software flow, service flow, service type, scenario, bring-up, initialization, static configuration, PL loading, clock source
+keywords: SWF, CRM, filter bank, system parameters, Shlomi, software flow, service flow, service type, scenario, bring-up, initialization, static configuration, PL loading, clock source
 ---
 
 ## Service-type flow
@@ -115,3 +115,15 @@ Top-level flow names stages such as OBG initialization and the parameters each n
 Detailed implementation of the underlying flow comes in a later phase. [RAW-20261120-01: "Detailed implementation of the underlying flow could be addressed in a later phase"]
 Raúl may contribute to the OBG initialization flow. [RAW-20261120-01: "with Raúl potentially contributing to the OBG initialization flow"]
 **Action (Marco, due later that day):** Send Adi a draft diagram, even if incomplete. [RAW-20261120-01: "send a draft diagram later that day, even if incomplete"]
+
+## Software flow and module specifications (meeting, 2026-11-24)
+Two software flows are proposed, including a tester for device and clock bring-up. [RAW-20261124-07: "Marco said two software flows had been proposed following an internal discussion, including a tester intended to check device and clock bring-up."]
+The team still needs an internal follow-up and coordination with the software team. [RAW-20261124-07: "The team still needs an internal follow-up and coordination with the software team to establish status, dependencies, and next steps."]
+The software team must be included in discussions of required flows and dependencies. [RAW-20261124-07: "the software team must be included in discussions of required flows and dependencies"]
+The filter-bank material is a draft of how the existing implementation works, not a final specification. [RAW-20261124-07: "The filter-bank material is currently a draft describing how the existing implementation works rather than a finalized specification."]
+The needed filter-bank content is understood but not yet formally documented. [RAW-20261124-07: "Marco said the required content is understood in principle but has not yet been documented formally."]
+CRM module specification work has advanced. [RAW-20261124-07: "Marco reported that work had advanced on the CRM module specification and the software-flow effort"]
+Clock-crossing and Aurora discussions slowed formalizing the remaining module documents. [RAW-20261124-07: "the clock-crossing and Aurora discussions had affected progress on formalizing the remaining module documents"]
+Shlomi circulated a proposed system-level parameter list. [RAW-20261124-07: "Nilay noted that Shlomi had circulated a proposed system-level parameter list."]
+The system-level team meeting is not yet scheduled. [RAW-20261124-07: "The team can review and amend the list before a future meeting with the system-level team, which had not yet been scheduled."]
+**Action (Nilay, Marco):** Review and amend the parameter list before the system-level meeting. [RAW-20261124-07: "Review Shlomi’s proposed system-level parameter list and update or add parameters before the system-level team meeting is scheduled."]

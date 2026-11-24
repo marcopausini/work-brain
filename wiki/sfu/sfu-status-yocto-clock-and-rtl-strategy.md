@@ -1,9 +1,9 @@
 ---
 title: SFU status — Yocto clock, register access, RTL strategy
 project: sfu
-updated: 2026-11-20
+updated: 2026-11-24
 summary: "SFU status: Yocto clock, register access, RTL integration and test strategy, RFDC, SFP and fiber link"
-keywords: SFU status, Yocto, PetaLinux, 10.24 MHz, clock, register access, RTL integration, RFX DPC, SFP, fiber, RF front-end, RFDC
+keywords: SFU status, Yocto, band Doppler, band gain, bitstream, verification, Ori, PetaLinux, 10.24 MHz, clock, register access, RTL integration, RFX DPC, SFP, fiber, RF front-end, RFDC
 ---
 
 ## Yocto clock quality
@@ -118,3 +118,14 @@ Raúl has separate scripts for Aurora and PHY PRBS. [RAW-20261120-02: "I have my
 A Petalinux image with Lua support was shared. [RAW-20261120-02: "I'm attaching an image version with full LUA support"]
 Its Lua scripts read the OBG block ID, then bring up lane 0 step by step. [RAW-20261120-02: "LUA scripts they read the OBG block ID, then bring up lane 0 of the fiber link step by step"]
 Image name: rfx-beta-0.1.22. [RAW-20261120-02: "rfx-beta-0.1.22 1.7z"]
+
+## RFIF integration and verification (meeting, 2026-11-24)
+The top-level design includes band gain, band Doppler, CW inject, RFIF and the other band-processing blocks. [RAW-20261124-07: "The top-level design includes band gain, band Doppler, CW inject, RFIF, and the other RFIF/band-processing blocks."]
+Band Doppler is still in block-level verification. [RAW-20261124-07: "Band Doppler remains under block-level verification"]
+Top-level verification follows sign-off of the individual modules. [RAW-20261124-07: "Once the verification team signs off the individual modules, the team can move to the top-level verification environment."]
+Testing and bitstream generation depend on whether verification finds bugs. [RAW-20261124-07: "Testing and bitstream generation depend on whether verification identifies bugs"]
+**Action (Verification team):** Finish block-level verification of Band Doppler, then test and verify at top level. [RAW-20261124-07: "Complete block-level verification of the Band Doppler module and, after sign-off, proceed with testing and top-level verification."]
+Viswa built a bitstream for Bikas to integrate into Yocto. [RAW-20261124-07: "Viswa had already built a bitstream for Bikas to integrate into the Yocto environment."]
+The RFDC-library integration issue in the Yocto build is resolved. [RAW-20261124-07: "the RFDC-library integration issue affecting the Yocto build had been resolved"]
+**Action (Ori):** Issue the official Yocto release with documentation. [RAW-20261124-07: "Issue the official Yocto release with supporting documentation for the existing flow after the RFDC-library integration fix is incorporated."]
+**Action (Nilay):** Update RFIF ticket statuses. [RAW-20261124-07: "Update the RFIF-related ticket statuses and move completed tickets to Done."]

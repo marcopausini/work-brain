@@ -386,3 +386,63 @@ source: RAW-20261124-05
 quote: "Evaluate OBG timing closure at 384 MHz."
 created: 2026-11-24
 ```
+
+### TODO-SFU-0036 · Align DCU beam/bin-mapper with SFU channel-mapper
+```yaml
+id: TODO-SFU-0036
+status: open
+owner: Anudeep, Marco
+due:
+priority:
+source: RAW-20261124-06
+quote: "Align the DCU beam/bin-mapper definitions with the SFU channel-mapper implementation and report any reuse opportunities or mismatches."
+created: 2026-11-24
+```
+
+### TODO-SFU-0037 · Confirm thin OBG adapter and control-region behavior for DCU Lite
+```yaml
+id: TODO-SFU-0037
+status: open
+owner: Purnachandra, Marco, Raúl, Anudeep
+due:
+priority:
+source: RAW-20261124-06
+quote: "Confirm the required thin adapter and frame/control-region behavior for the initial DCU Light OBG data path, and incorporate the agreed interface into the implementation plan."
+created: 2026-11-24
+```
+
+### TODO-SFU-0038 · SFU/DCU meeting on OBG line rate and SFP
+```yaml
+id: TODO-SFU-0038
+status: open
+owner: Shlomi, Adi, Purnachandra, Raúl, Marco, Anudeep
+due:
+priority:
+source: RAW-20261124-06
+quote: "Hold a focused SFU/DCU meeting to decide whether to retain the 19.6-Gbps OBG rate with CDR bypass or change the OBG design to a supported rate such as approximately 24 Gbps/25 Gbps, including lab validation and error-rate impact."
+created: 2026-11-24
+```
+
+### TODO-SFU-0039 · Check recovered-clock path, reference clock and CDC for the new OBG line rate
+```yaml
+id: TODO-SFU-0039
+status: open
+owner: Raúl, Marco
+due:
+priority:
+source: RAW-20261124-07
+quote: "including the recovered-clock path to the jitter cleaner, reference-clock configuration, and required clock-domain crossings. (Raúl, Marco)"
+created: 2026-11-24
+```
+
+### TODO-SFU-0040 · Review Shlomi's system-level parameter list
+```yaml
+id: TODO-SFU-0040
+status: open
+owner: Nilay, Marco
+due:
+priority:
+source: RAW-20261124-07
+quote: "Review Shlomi’s proposed system-level parameter list and update or add parameters before the system-level team meeting is scheduled. (Nilay, Marco)"
+created: 2026-11-24
+```

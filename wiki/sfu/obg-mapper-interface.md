@@ -1,9 +1,9 @@
 ---
 title: OBG to mapper interface — 72-bit plus sideband vs 64-bit stream
 project: sfu
-updated: 2026-11-17
-summary: "OBG to mapper interface: 72-bit plus sideband vs 64-bit stream, CMT transport, OBG frame and ICD"
-keywords: OBG, mapper, interface, 72-bit, 64-bit, sideband, CMT, ICD, bitstream, frame
+updated: 2026-11-24
+summary: "OBG to mapper interface: 72-bit plus sideband vs 64-bit stream, CMT transport, OBG frame and ICD, DCU Lite thin path and mapper reuse"
+keywords: OBG, mapper, interface, 72-bit, 64-bit, sideband, CMT, ICD, bitstream, frame, thin path, AXI payload, DCU Lite, beam mapper, bin mapper, channel mapper
 ---
 
 ## Responsibilities
@@ -51,3 +51,15 @@ Marco: mapper buffers channels and reads them by channel-map address. [RAW-20261
 Marco: a shared 64-bit CDC FIFO is simpler. [RAW-20261117-03: "a shared 64-bit clock-domain-crossing FIFO and common stream a simpler implementation"]
 Adi: slow control needs no timing-sensitive transport. [RAW-20261117-03: "slow control data does not necessarily need the same timing-sensitive transport as the sample path"]
 Marco: the protocol carries the value every frame. [RAW-20261117-03: "the protocol requires the relevant value to be written or carried every frame"]
+
+## DCU Lite thin OBG path and mapper reuse (meeting, 2026-11-23)
+Marco: the OBG framework normally expects a complete frame. [RAW-20261124-06: "Marco noted that the OBG framework normally expects a complete frame with a defined number of data and control bits"]
+Raúl: the initial thin path transfers only the AXI payload; the rest of the frame is defined later. [RAW-20261124-06: "Raúl clarified that, for the initial thin data path, only the AXI payload will be transferred and the remaining frame definition will be completed later"]
+**Decision (meeting, 2026-11-23):** Marco accepts the thin path if the OBG framework adapter can skip the control region in the first version. [RAW-20261124-06: "Marco accepted this approach provided the OBG framework adapter can skip the control region in the first version"]
+**Action (Purnachandra, Marco, Raúl, Anudeep):** Confirm the thin adapter and control-region behavior for the DCU Lite OBG path. [RAW-20261124-06: "Confirm the required thin adapter and frame/control-region behavior for the initial DCU Light OBG data path, and incorporate the agreed interface into the implementation plan. (Purnachandra, Marco, Raúl, Anudeep)"]
+The DCU beam mapper selects the destination container and the FPGA or ASIC filter-bank clock domain. [RAW-20261124-06: "The beam mapper will select the destination container and the appropriate FPGA or ASIC filter-bank clock domain"]
+The DCU bin mapper keeps SFU channel-mapper capabilities, including mapping a channel to an OBG lane. [RAW-20261124-06: "The bin mapper is expected to retain capabilities similar to the SFU channel mapper, including mapping a channel to an OBG lane"]
+Marco: SFU and DCU producer-consumer interfaces are meant to be as symmetric as possible. [RAW-20261124-06: "Marco said the SFU and DCU producer-consumer interfaces were intended to be as symmetric as possible"]
+The DCU can reuse the SFU channel-mapper interface template. [RAW-20261124-06: "allowing the DCU to reuse the SFU channel-mapper interface template"]
+Main difference: the DCU mapping table comes from management software. [RAW-20261124-06: "the DCU mapping table is supplied by management software rather than by the SFU inline mapping table"]
+**Action (Anudeep, Marco):** Align DCU beam/bin-mapper definitions with the SFU channel mapper and report reuse or mismatches. [RAW-20261124-06: "Align the DCU beam/bin-mapper definitions with the SFU channel-mapper implementation and report any reuse opportunities or mismatches. (Anudeep, Marco)"]

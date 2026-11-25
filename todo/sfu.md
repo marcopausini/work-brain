@@ -446,3 +446,15 @@ source: RAW-20261124-07
 quote: "Review Shlomi’s proposed system-level parameter list and update or add parameters before the system-level team meeting is scheduled. (Nilay, Marco)"
 created: 2026-11-24
 ```
+
+### TODO-SFU-0041 · Keep fad3-subsystems.py before deleting mp-arch-framework
+```yaml
+id: TODO-SFU-0041
+status: open
+owner: Marco
+due:
+priority:
+source: RAW-20261125-01
+quote: "before deleting the mp-arch-framework, keep the .py script"
+created: 2026-11-25
+```

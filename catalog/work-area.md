@@ -423,7 +423,7 @@ Source `/workarea/apaweuc1svm02/marco.pausini/fpga-team/work-area` at `109fdff`;
 | CAT-WA-0417 | `done/common-repos/handoff.md` | 109fdff | 2026-11-07 | md | 4016 |  | listed |  |  |
 | CAT-WA-0418 | `done/common-repos/plan.md` | 109fdff | 2026-11-07 | md | 3587 |  | listed |  |  |
 | CAT-WA-0419 | `done/crm-bringup/closeout-facts.md` | 109fdff | 2026-11-07 | md | 2457 |  | listed |  |  |
-| CAT-WA-0420 | `done/crm-bringup/closeout.md` | 109fdff | 2026-11-07 | md | 5854 |  | listed |  |  |
+| CAT-WA-0420 | `done/crm-bringup/closeout.md` | 109fdff | 2026-11-07 | md | 5854 |  | distilled | wiki/sfu/crm-module-status.md | RAW-20261125-05 |  |
 | CAT-WA-0421 | `done/crm-bringup/handoff.md` | 109fdff | 2026-11-07 | md | 8408 |  | listed |  |  |
 | CAT-WA-0422 | `done/crm-bringup/pr.md` | 109fdff | 2026-11-07 | md | 2796 |  | listed |  |  |
 | CAT-WA-0423 | `done/crm-bringup/scope.md` | 109fdff | 2026-11-07 | md | 2620 |  | listed |  |  |
@@ -1171,7 +1171,7 @@ Source `/workarea/apaweuc1svm02/marco.pausini/fpga-team/work-area` at `109fdff`;
 | CAT-WA-1165 | `templates/plan.md` | 109fdff | 2026-11-20 | md | 2740 |  | listed |  |  |
 | CAT-WA-1166 | `templates/pm-inbox.md` | 109fdff | 2026-11-20 | md | 650 |  | listed |  |  |
 | CAT-WA-1167 | `todo-engine.md` | 109fdff | 2026-11-07 | md | 19457 |  | listed |  |  |
-| CAT-WA-1168 | `todo.md` | 109fdff | 2026-11-21 | md | 42157 |  | listed |  |  |
+| CAT-WA-1168 | `todo.md` | 109fdff | 2026-11-21 | md | 42157 |  | distilled | wiki/sfu/crm-module-status.md | RAW-20261125-07 | TODO-SFU-0047 TODO-SFU-0048 |
 | CAT-WA-1169 | `work/_tmp/company-report-night-2026-11-07.md` | 109fdff | 2026-11-07 | md | 12447 |  | listed |  |  |
 | CAT-WA-1170 | `work/_tmp/company-ws-2026-11-07/A.json` | 109fdff | 2026-11-07 | json | 461 |  | listed |  |  |
 | CAT-WA-1171 | `work/_tmp/company-ws-2026-11-07/A.run/logs/A-workspace.json` | 109fdff | 2026-11-07 | json | 5272 |  | listed |  |  |
@@ -3186,14 +3186,14 @@ Source `/workarea/apaweuc1svm02/marco.pausini/fpga-team/work-area` at `109fdff`;
 | CAT-WA-3180 | `work/claude-cleanup/handoff.md` | 109fdff | 2026-11-21 | md | 4327 |  | listed |  |  |
 | CAT-WA-3181 | `work/claude-cleanup/plan.md` | 109fdff | 2026-11-21 | md | 2389 |  | listed |  |  |
 | CAT-WA-3182 | `work/clock-config/handoff.md` | 109fdff | 2026-11-07 | md | 5945 |  | listed |  |  |
-| CAT-WA-3183 | `work/clock-config/plan.md` | 109fdff | 2026-11-05 | md | 6157 |  | listed |  |  |
+| CAT-WA-3183 | `work/clock-config/plan.md` | 109fdff | 2026-11-05 | md | 6157 |  | distilled | wiki/sfu/crm-module-status.md | RAW-20261125-13 | TODO-SFU-0046 |
 | CAT-WA-3184 | `work/clock-config/uri-list.md` | 109fdff | 2026-10-31 | md | 6585 |  | listed |  |  |
 | CAT-WA-3185 | `work/crm-phase1/brief.md` | 109fdff | 2026-10-26 | md | 7658 |  | listed |  |  |
-| CAT-WA-3186 | `work/crm-phase1/gate1.md` | 109fdff | 2026-10-27 | md | 2748 |  | listed |  |  |
+| CAT-WA-3186 | `work/crm-phase1/gate1.md` | 109fdff | 2026-10-27 | md | 2748 |  | distilled | wiki/sfu/crm-module-status.md | RAW-20261125-09 |  |
 | CAT-WA-3187 | `work/crm-phase1/handoff.md` | 109fdff | 2026-11-07 | md | 5862 |  | listed |  |  |
 | CAT-WA-3188 | `work/crm-phase1/inputs/2026-10-31-pl-diagram-reset-report.md` | 109fdff | 2026-10-31 | md | 8672 |  | listed |  |  |
-| CAT-WA-3189 | `work/crm-phase1/plan.md` | 109fdff | 2026-11-05 | md | 8713 |  | listed |  |  |
-| CAT-WA-3190 | `work/crm-phase1/pm-inbox.md` | 109fdff | 2026-11-07 | md | 21268 |  | listed |  |  |
+| CAT-WA-3189 | `work/crm-phase1/plan.md` | 109fdff | 2026-11-05 | md | 8713 |  | distilled | wiki/sfu/crm-module-status.md | RAW-20261125-08 | TODO-SFU-0044 |
+| CAT-WA-3190 | `work/crm-phase1/pm-inbox.md` | 109fdff | 2026-11-07 | md | 21268 |  | distilled | wiki/sfu/crm-module-status.md | RAW-20261125-10 |  |
 | CAT-WA-3191 | `work/crm-phase1/teach/a-boundary.md` | 109fdff | 2026-10-27 | md | 4044 |  | listed |  |  |
 | CAT-WA-3192 | `work/crm-phase1/teach/a-boundary.png` | 109fdff | 2026-10-27 | png | 127068 | no-text | listed |  |  |
 | CAT-WA-3193 | `work/crm-phase1/teach/b-reset-inventory.md` | 109fdff | 2026-10-27 | md | 4873 |  | listed |  |  |
@@ -3353,7 +3353,7 @@ Source `/workarea/apaweuc1svm02/marco.pausini/fpga-team/work-area` at `109fdff`;
 | CAT-WA-3347 | `work/debug-static/handoff.md` | 109fdff | 2026-11-04 | md | 3998 |  | listed |  |  |
 | CAT-WA-3348 | `work/device-bringup/gate1.md` | 109fdff | 2026-10-27 | md | 18959 |  | distilled | wiki/sfu/sfu-reset-tree.md | RAW-20261125-04 |  |
 | CAT-WA-3349 | `work/device-bringup/handoff.md` | 109fdff | 2026-11-07 | md | 6929 |  | listed |  |  |
-| CAT-WA-3350 | `work/device-bringup/plan.md` | 109fdff | 2026-11-05 | md | 32191 |  | listed |  |  |
+| CAT-WA-3350 | `work/device-bringup/plan.md` | 109fdff | 2026-11-05 | md | 32191 |  | distilled | wiki/sfu/crm-module-status.md | RAW-20261125-12 | TODO-SFU-0042 TODO-SFU-0043 TODO-SFU-0045 |
 | CAT-WA-3351 | `work/device-bringup/pm-inbox.md` | 109fdff | 2026-11-20 | md | 24231 |  | listed |  |  |
 | CAT-WA-3352 | `work/device-bringup/proposals/2026-10-28-critique.md` | 109fdff | 2026-10-28 | md | 3199 |  | listed |  |  |
 | CAT-WA-3353 | `work/device-bringup/proposals/2026-10-28-reground.md` | 109fdff | 2026-10-28 | md | 2678 |  | listed |  |  |

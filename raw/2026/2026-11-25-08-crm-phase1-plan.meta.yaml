@@ -1,0 +1,11 @@
+id: RAW-20261125-08
+received: 2026-11-25
+type: legacy
+title: "crm-phase1 plan"
+project: sfu
+sha256: 16d5aa33fe12664bb11526cd8cdb63348c8801a1cc7f8fbfe5f640951d30aefd
+source: "work/crm-phase1/plan.md@109fdff"
+source_repo: work-area
+source_date: 2026-11-05
+origin: CAT-WA-3189
+source_sha256: 16d5aa33fe12664bb11526cd8cdb63348c8801a1cc7f8fbfe5f640951d30aefd

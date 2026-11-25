@@ -458,3 +458,87 @@ source: RAW-20261125-01
 quote: "before deleting the mp-arch-framework, keep the .py script"
 created: 2026-11-25
 ```
+
+### TODO-SFU-0042 · Confirm the device-bringup rescope (as of 2026-11-05)
+```yaml
+id: TODO-SFU-0042
+status: open
+owner: Marco
+due:
+priority:
+source: RAW-20261125-12
+quote: "pm-inbox #16 (rescope, open): Marco must confirm (asked by session -30, no answer yet)"
+created: 2026-11-25
+```
+
+### TODO-SFU-0043 · Give the rulings device-bringup waits for (as of 2026-11-05)
+```yaml
+id: TODO-SFU-0043
+status: open
+owner: Marco
+due:
+priority:
+source: RAW-20261125-12
+quote: "(from g3-gate.md f83c82a); waiting for Marco's rulings"
+created: 2026-11-25
+```
+
+### TODO-SFU-0044 · Rule the crm-phase1 brief and reset brief (as of 2026-11-05)
+```yaml
+id: TODO-SFU-0044
+status: open
+owner: Marco
+due:
+priority:
+source: RAW-20261125-08
+quote: "Marco rules brief.md + reset-brief.md"
+created: 2026-11-25
+```
+
+### TODO-SFU-0045 · Send the drafted device-bringup requests (as of 2026-11-05)
+```yaml
+id: TODO-SFU-0045
+status: open
+owner: Marco
+due:
+priority:
+source: RAW-20261125-12
+quote: "Requests for Marco to send: requests.md V3, V4, R5 (+ B1–B3, R1–R4, V1–V2)"
+created: 2026-11-25
+```
+
+### TODO-SFU-0046 · Give the Si5394 driver and profile path, save the Bikas guide (as of 2026-11-05)
+```yaml
+id: TODO-SFU-0046
+status: open
+owner: Marco
+due:
+priority:
+source: RAW-20261125-13
+quote: "Waiting on Marco: Si5394 driver + ClockBuilder profile path (1B.1); Bikas guide saved (1.2)."
+created: 2026-11-25
+```
+
+### TODO-SFU-0047 · Get the sat-type switch retention ruling (as of 2026-11-21)
+```yaml
+id: TODO-SFU-0047
+status: open
+owner: Marco
+due:
+priority:
+source: RAW-20261125-07
+quote: "Sat-type switch retention: target = decline, every field resets on its domain reset; fallback C. Needs Shlomi; then FAD §4.4.1 R5, rf_if C-08 | Marco → Shlomi; fpga-arch"
+created: 2026-11-25
+```
+
+### TODO-SFU-0048 · Tell the crm session the satellite-type owner (as of 2026-11-21)
+```yaml
+id: TODO-SFU-0048
+status: open
+owner: Marco
+due:
+priority:
+source: RAW-20261125-07
+quote: "crm B1: satellite-type owner, one SFU value feeding obg_link + bins_sel (S-E, BS-OQ-18): tell the crm session | Marco"
+created: 2026-11-25
+```

@@ -1,0 +1,11 @@
+id: RAW-20261125-07
+received: 2026-11-25
+type: legacy
+title: "work-area todo branch sequencing"
+project: sfu
+sha256: 03d546942a20e1384cac320831cb55ae0648e18693f69b6281cbc5cbfc6cb664
+source: "todo.md@109fdff"
+source_repo: work-area
+source_date: 2026-11-21
+origin: CAT-WA-1168
+source_sha256: 03d546942a20e1384cac320831cb55ae0648e18693f69b6281cbc5cbfc6cb664

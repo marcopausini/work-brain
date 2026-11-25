@@ -1,0 +1,11 @@
+id: RAW-20261125-13
+received: 2026-11-25
+type: legacy
+title: "clock-config plan"
+project: sfu
+sha256: 2c1ec56ba9df9c457ab1722bc6342f3acd18f7f8e8740557f95f79195492aeb8
+source: "work/clock-config/plan.md@109fdff"
+source_repo: work-area
+source_date: 2026-11-05
+origin: CAT-WA-3183
+source_sha256: 2c1ec56ba9df9c457ab1722bc6342f3acd18f7f8e8740557f95f79195492aeb8

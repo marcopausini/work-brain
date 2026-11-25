@@ -1,0 +1,11 @@
+id: RAW-20261125-12
+received: 2026-11-25
+type: legacy
+title: "device-bringup plan"
+project: sfu
+sha256: c1ca6154bd1d9b4b50b4d2abcd2001a58fceab4511820e169ed97bfbc5d44ccb
+source: "work/device-bringup/plan.md@109fdff"
+source_repo: work-area
+source_date: 2026-11-05
+origin: CAT-WA-3350
+source_sha256: c1ca6154bd1d9b4b50b4d2abcd2001a58fceab4511820e169ed97bfbc5d44ccb

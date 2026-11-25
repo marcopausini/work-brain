@@ -1,0 +1,11 @@
+id: RAW-20261125-10
+received: 2026-11-25
+type: legacy
+title: "crm-phase1 pm-inbox"
+project: sfu
+sha256: 96c3e76ab6b7902fcee0e343020d9443f48de7b5eb3b7cb445359b28ec29ac31
+source: "work/crm-phase1/pm-inbox.md@109fdff"
+source_repo: work-area
+source_date: 2026-11-07
+origin: CAT-WA-3190
+source_sha256: 96c3e76ab6b7902fcee0e343020d9443f48de7b5eb3b7cb445359b28ec29ac31

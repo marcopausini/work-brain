@@ -1,0 +1,11 @@
+id: RAW-20261125-06
+received: 2026-11-25
+type: legacy
+title: "crm-bringup closeout facts"
+project: sfu
+sha256: 752e2b3932170b626901f3613cd92de9270066fa3397eae91edeba1367da7a2e
+source: "done/crm-bringup/closeout-facts.md@109fdff"
+source_repo: work-area
+source_date: 2026-11-07
+origin: CAT-WA-0419
+source_sha256: 752e2b3932170b626901f3613cd92de9270066fa3397eae91edeba1367da7a2e

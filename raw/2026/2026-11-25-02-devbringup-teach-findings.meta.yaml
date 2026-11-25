@@ -1,0 +1,11 @@
+id: RAW-20261125-02
+received: 2026-11-25
+type: legacy
+title: "device-bringup teach findings"
+project: sfu
+sha256: 3edcbd34de7a39ae113951a160f9c66c10b5c8a0065f1bbacc083cdba580c904
+source: "work/device-bringup/teach/findings.md@109fdff"
+source_repo: work-area
+source_date: 2026-10-27
+origin: CAT-WA-3397
+source_sha256: 3edcbd34de7a39ae113951a160f9c66c10b5c8a0065f1bbacc083cdba580c904

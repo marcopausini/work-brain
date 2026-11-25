@@ -3351,7 +3351,7 @@ Source `/workarea/apaweuc1svm02/marco.pausini/fpga-team/work-area` at `109fdff`;
 | CAT-WA-3345 | `work/debug-points/r7-sweep.md` | 109fdff | 2026-11-02 | md | 27070 |  | listed |  |  |
 | CAT-WA-3346 | `work/debug-points/source-points.md` | 109fdff | 2026-11-02 | md | 29857 |  | listed |  |  |
 | CAT-WA-3347 | `work/debug-static/handoff.md` | 109fdff | 2026-11-04 | md | 3998 |  | listed |  |  |
-| CAT-WA-3348 | `work/device-bringup/gate1.md` | 109fdff | 2026-10-27 | md | 18959 |  | listed |  |  |
+| CAT-WA-3348 | `work/device-bringup/gate1.md` | 109fdff | 2026-10-27 | md | 18959 |  | distilled | wiki/sfu/sfu-reset-tree.md | RAW-20261125-04 |  |
 | CAT-WA-3349 | `work/device-bringup/handoff.md` | 109fdff | 2026-11-07 | md | 6929 |  | listed |  |  |
 | CAT-WA-3350 | `work/device-bringup/plan.md` | 109fdff | 2026-11-05 | md | 32191 |  | listed |  |  |
 | CAT-WA-3351 | `work/device-bringup/pm-inbox.md` | 109fdff | 2026-11-20 | md | 24231 |  | listed |  |  |
@@ -3396,11 +3396,11 @@ Source `/workarea/apaweuc1svm02/marco.pausini/fpga-team/work-area` at `109fdff`;
 | CAT-WA-3390 | `work/device-bringup/teach/d-m1-cut.md` | 109fdff | 2026-10-27 | md | 10390 |  | listed |  |  |
 | CAT-WA-3391 | `work/device-bringup/teach/d-m1-cut.png` | 109fdff | 2026-10-27 | png | 128198 | no-text | listed |  |  |
 | CAT-WA-3392 | `work/device-bringup/teach/d-m1-cut.svg` | 109fdff | 2026-10-27 | svg | 9809 | no-text | listed |  |  |
-| CAT-WA-3393 | `work/device-bringup/teach/e-reset-tree.md` | 109fdff | 2026-10-27 | md | 9056 |  | listed |  |  |
+| CAT-WA-3393 | `work/device-bringup/teach/e-reset-tree.md` | 109fdff | 2026-10-27 | md | 9056 |  | distilled | wiki/sfu/sfu-reset-tree.md | RAW-20261125-03 |  |
 | CAT-WA-3394 | `work/device-bringup/teach/e-reset-tree.png` | 109fdff | 2026-10-27 | png | 148475 | no-text | listed |  |  |
 | CAT-WA-3395 | `work/device-bringup/teach/e-reset-tree.svg` | 109fdff | 2026-10-27 | svg | 11351 | no-text | listed |  |  |
 | CAT-WA-3396 | `work/device-bringup/teach/fig_reset_tree.py` | 109fdff | 2026-10-27 | py | 9665 |  | listed |  |  |
-| CAT-WA-3397 | `work/device-bringup/teach/findings.md` | 109fdff | 2026-10-27 | md | 13188 |  | listed |  |  |
+| CAT-WA-3397 | `work/device-bringup/teach/findings.md` | 109fdff | 2026-10-27 | md | 13188 |  | distilled | wiki/sfu/sfu-reset-tree.md | RAW-20261125-02 |  |
 | CAT-WA-3398 | `work/device-bringup/teach/reset-tree-bd.png` | 109fdff | 2026-10-27 | png | 292617 | no-text | listed |  |  |
 | CAT-WA-3399 | `work/device-bringup/teach/reset-tree-bd.svg` | 109fdff | 2026-10-27 | svg | 19438 | no-text | listed |  |  |
 | CAT-WA-3400 | `work/doc-chain/bin/seal.py` | 109fdff | 2026-11-04 | py | 2044 |  | listed |  |  |
